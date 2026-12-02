@@ -260,11 +260,22 @@ async function loadData(){
   render();
 }
 
+function advientoDay(){
+  // fecha en Argentina (zona horaria local del usuario)
+  const now=new Date();
+  const fmt=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires',year:'numeric',month:'numeric',day:'numeric'});
+  const parts=Object.fromEntries(fmt.formatToParts(now).map(p=>[p.type,p.value]));
+  const m=Number(parts.month),d=Number(parts.day);
+  if(m===12&&d>=1&&d<=24)return d;
+  if(m===12&&d>24)return 24;
+  return 1;
+}
 function render(){
   const dias=data.dias||[];
   countEl.textContent=String(dias.length);
   if(!dias.length){stage.innerHTML='<div class="done"><h2>Todavía no hay razones cargadas.</h2></div>';icons();return;}
-  const dia=dias[0];
+  const target=advientoDay();
+  const dia=dias.find(x=>Number(x.dia)===target) || dias[dias.length-1];
   currentDia=dia.dia;
   const wrap=document.createElement('div');wrap.style.cssText='display:flex;flex-direction:column;align-items:center;width:100%';
   wrap.innerHTML=`<div class="single" id="single"><div class="card">
@@ -334,6 +345,7 @@ window.addEventListener('load',()=>{
   icons();
   if(hasGSAP)gsap.fromTo('.orb',{scale:.7,opacity:0},{scale:1,opacity:.45,duration:2,stagger:.2,ease:'power2.out'});
   loadData();
+  setInterval(()=>{if(currentDia!==advientoDay())loadData();},60000);
 });
 if(document.readyState==='complete')window.dispatchEvent(new Event('load'));
 </script>
