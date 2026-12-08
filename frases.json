@@ -33,21 +33,69 @@
       "dia": 8,
       "texto": "Te amo porque aunque se nos caiga la mesa mesa nuestro amorcito siempre nos levanta."
     },
-    { "dia": 9, "texto": "Te amo porque me esperaste aunque llegué tarde, y con una sonrisa me dijiste que no pasaba nada." },
-    { "dia": 10, "texto": "Te amo con la calma de saber que, pase lo que pase, siempre voy a volver a vos." },
-    { "dia": 11, "texto": "Te amo porque me mirás cuando hablo, como si lo que digo valiera la pena escucharse." },
-    { "dia": 12, "texto": "Te amo con la paciencia de tus manos y con esa voz que me dice amor sin ningún esfuerzo." },
-    { "dia": 13, "texto": "Te amo porque hasta el silencio contigo se me llena de cosas lindas que no sé decir." },
-    { "dia": 14, "texto": "Te amo con la ilusión de cada mañana que empieza con tu mensaje y termina con tu nombre." },
-    { "dia": 15, "texto": "Te amo porque te acordás de los detalles que yo ni recuerdo haberte contado." },
-    { "dia": 16, "texto": "Te amo con las ganas de abrazarte fuerte cuando te ponés triste, y no soltarte hasta que sonrías." },
-    { "dia": 17, "texto": "Te amo porque me hacés sentir en casa aunque estemos lejos, y eso no se explica, se siente." },
-    { "dia": 18, "texto": "Te amo con la certeza de que no necesito buscar más, porque ya te encontré a vos." },
-    { "dia": 19, "texto": "Te amo porque me mirás con esos ojitos que un día me eligieron y nunca más me soltaron." },
-    { "dia": 20, "texto": "Te amo con el coraje de decirte lo que siento aunque se me trabe la voz, porque con vos siempre sale." },
-    { "dia": 21, "texto": "Te amo porque seguís siendo mi lugar favorito, incluso en los días que todo se pone difícil." },
-    { "dia": 22, "texto": "Te amo con la ternura de tus 'buen día, amorcito' que me arreglan antes de levantarme." },
-    { "dia": 23, "texto": "Te amo porque elegiste quedarte, y yo elijo elegirte a vos todos los días, sin falta." },
-    { "dia": 24, "texto": "Te amo con todo lo que fuimos, con todo lo que somos y con todo lo que todavía nos falta vivir juntos." }
+    {
+      "dia": 9,
+      "texto": "Te amo Aunque no quieras ver pelis conmigo."
+    },
+    {
+      "dia": 10,
+      "texto": "Te amo con la calma de saber que, pase lo que pase, siempre voy a volver a vos."
+    },
+    {
+      "dia": 11,
+      "texto": "Te amo porque me mirás cuando hablo, como si lo que digo valiera la pena escucharse."
+    },
+    {
+      "dia": 12,
+      "texto": "Te amo con la paciencia de tus manos y con esa voz que me dice amor sin ningún esfuerzo."
+    },
+    {
+      "dia": 13,
+      "texto": "Te amo porque hasta el silencio contigo se me llena de cosas lindas que no sé decir."
+    },
+    {
+      "dia": 14,
+      "texto": "Te amo con la ilusión de cada mañana que empieza con tu mensaje y termina con tu nombre."
+    },
+    {
+      "dia": 15,
+      "texto": "Te amo porque te acordás de los detalles que yo ni recuerdo haberte contado."
+    },
+    {
+      "dia": 16,
+      "texto": "Te amo con las ganas de abrazarte fuerte cuando te ponés triste, y no soltarte hasta que sonrías."
+    },
+    {
+      "dia": 17,
+      "texto": "Te amo porque me hacés sentir en casa aunque estemos lejos, y eso no se explica, se siente."
+    },
+    {
+      "dia": 18,
+      "texto": "Te amo con la certeza de que no necesito buscar más, porque ya te encontré a vos."
+    },
+    {
+      "dia": 19,
+      "texto": "Te amo porque me mirás con esos ojitos que un día me eligieron y nunca más me soltaron."
+    },
+    {
+      "dia": 20,
+      "texto": "Te amo con el coraje de decirte lo que siento aunque se me trabe la voz, porque con vos siempre sale."
+    },
+    {
+      "dia": 21,
+      "texto": "Te amo porque seguís siendo mi lugar favorito, incluso en los días que todo se pone difícil."
+    },
+    {
+      "dia": 22,
+      "texto": "Te amo con la ternura de tus 'buen día, amorcito' que me arreglan antes de levantarme."
+    },
+    {
+      "dia": 23,
+      "texto": "Te amo porque elegiste quedarte, y yo elijo elegirte a vos todos los días, sin falta."
+    },
+    {
+      "dia": 24,
+      "texto": "Te amo con todo lo que fuimos, con todo lo que somos y con todo lo que todavía nos falta vivir juntos."
+    }
   ]
 }
